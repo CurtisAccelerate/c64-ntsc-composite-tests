@@ -1,0 +1,4 @@
+/dist/
+/reference/
+__pycache__/
+*.sym

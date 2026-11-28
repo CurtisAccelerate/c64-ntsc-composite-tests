@@ -1,0 +1,31 @@
+name: Hardware test result
+description: Share what the PRGs show on your C64 and display
+title: "Hardware result – "
+body:
+  - type: input
+    id: machine
+    attributes:
+      label: C64 model, board and VIC-II
+      description: Include the revision if known. There is no need to open the machine.
+      placeholder: C64 breadbin, 250407, 6567R8
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Display, input and capture path
+      placeholder: Commodore 1702, front composite and rear separated inputs
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you see?
+      description: Which PRG, how many swatches looked distinct, and were the tints and gradients steady? Gray or inconclusive results are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: media
+    attributes:
+      label: Photos or video
+      description: Compare the same test over composite and separated video if possible.

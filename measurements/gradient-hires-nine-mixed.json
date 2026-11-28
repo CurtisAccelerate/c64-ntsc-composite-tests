@@ -1,0 +1,55 @@
+{
+  "method": "hires-nine-mixed",
+  "profiles": 12,
+  "ramps": [
+    {
+      "hue": "Amber",
+      "largest8LineStepDeltaE": 9.42,
+      "maxFieldDeltaE": 0.354,
+      "maxHueDriftFromNominalDegrees": 83.12,
+      "minDeltaEFromYC": 18.73,
+      "nominalRawTextureLstarRMS": 10.01,
+      "nominalFirstAndLastLstar": [
+        17.2,
+        62.2
+      ]
+    },
+    {
+      "hue": "Lime",
+      "largest8LineStepDeltaE": 10.05,
+      "maxFieldDeltaE": 0.948,
+      "maxHueDriftFromNominalDegrees": 53.93,
+      "minDeltaEFromYC": 13.04,
+      "nominalRawTextureLstarRMS": 10.71,
+      "nominalFirstAndLastLstar": [
+        17.7,
+        63.6
+      ]
+    },
+    {
+      "hue": "Blue",
+      "largest8LineStepDeltaE": 13.12,
+      "maxFieldDeltaE": 0.429,
+      "maxHueDriftFromNominalDegrees": 118.88,
+      "minDeltaEFromYC": 16.52,
+      "nominalRawTextureLstarRMS": 10.07,
+      "nominalFirstAndLastLstar": [
+        21.3,
+        67.2
+      ]
+    },
+    {
+      "hue": "Violet",
+      "largest8LineStepDeltaE": 12.18,
+      "maxFieldDeltaE": 1.168,
+      "maxHueDriftFromNominalDegrees": 112.74,
+      "minDeltaEFromYC": 12.96,
+      "nominalRawTextureLstarRMS": 9.99,
+      "nominalFirstAndLastLstar": [
+        20.4,
+        66.4
+      ]
+    }
+  ],
+  "selected": "hires-nine-mixed"
+}

@@ -1,0 +1,55 @@
+{
+  "method": "hires-nine-steps",
+  "profiles": 12,
+  "ramps": [
+    {
+      "hue": "Amber",
+      "largest8LineStepDeltaE": 20.52,
+      "maxFieldDeltaE": 0.004,
+      "maxHueDriftFromNominalDegrees": 84.16,
+      "minDeltaEFromYC": 18.74,
+      "nominalRawTextureLstarRMS": 9.53,
+      "nominalFirstAndLastLstar": [
+        16.1,
+        65.0
+      ]
+    },
+    {
+      "hue": "Lime",
+      "largest8LineStepDeltaE": 20.91,
+      "maxFieldDeltaE": 0.008,
+      "maxHueDriftFromNominalDegrees": 55.32,
+      "minDeltaEFromYC": 12.83,
+      "nominalRawTextureLstarRMS": 9.87,
+      "nominalFirstAndLastLstar": [
+        16.5,
+        66.3
+      ]
+    },
+    {
+      "hue": "Blue",
+      "largest8LineStepDeltaE": 28.17,
+      "maxFieldDeltaE": 0.009,
+      "maxHueDriftFromNominalDegrees": 119.48,
+      "minDeltaEFromYC": 16.5,
+      "nominalRawTextureLstarRMS": 9.59,
+      "nominalFirstAndLastLstar": [
+        20.3,
+        69.9
+      ]
+    },
+    {
+      "hue": "Violet",
+      "largest8LineStepDeltaE": 25.96,
+      "maxFieldDeltaE": 0.005,
+      "maxHueDriftFromNominalDegrees": 113.33,
+      "minDeltaEFromYC": 12.22,
+      "nominalRawTextureLstarRMS": 9.47,
+      "nominalFirstAndLastLstar": [
+        19.0,
+        69.1
+      ]
+    }
+  ],
+  "selected": "hires-nine-steps"
+}

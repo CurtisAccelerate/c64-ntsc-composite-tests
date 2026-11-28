@@ -1,0 +1,32 @@
+{
+  "words": [
+    "54AB",
+    "55AA",
+    "D52A",
+    "956A",
+    "B54A",
+    "A55A",
+    "AD52",
+    "AB54",
+    "AA55",
+    "2AD5",
+    "6A95",
+    "4AB5",
+    "52AD"
+  ],
+  "controls": [
+    "AAAA",
+    "A5A5"
+  ],
+  "wrongDotsAgainstFields": [
+    [
+      0,
+      46592
+    ],
+    [
+      46592,
+      0
+    ]
+  ],
+  "sha256": "1b69e6f1c24ffe7eff45330d8abb72463e7eea6a53b4b2671b8b77c0f5e8ff5d"
+}

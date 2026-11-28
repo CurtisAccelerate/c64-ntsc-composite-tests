@@ -1,0 +1,977 @@
+{
+  "paths": [
+    {
+      "name": "RC + 210/60 ns edges",
+      "corner_mhz": 4.5,
+      "rise_ns": 210,
+      "fall_ns": 60,
+      "edge_values_are_tau": false
+    },
+    {
+      "name": "RC only, 3.2 MHz",
+      "corner_mhz": 3.2,
+      "rise_ns": null,
+      "fall_ns": null,
+      "edge_values_are_tau": false
+    },
+    {
+      "name": "RC only, 6.0 MHz",
+      "corner_mhz": 6.0,
+      "rise_ns": null,
+      "fall_ns": null,
+      "edge_values_are_tau": false
+    },
+    {
+      "name": "RC + 180/75 ns edges",
+      "corner_mhz": 6.0,
+      "rise_ns": 180,
+      "fall_ns": 75,
+      "edge_values_are_tau": false
+    },
+    {
+      "name": "RC + 240/45 ns edges",
+      "corner_mhz": 3.2,
+      "rise_ns": 240,
+      "fall_ns": 45,
+      "edge_values_are_tau": false
+    },
+    {
+      "name": "Literal slow tau, 3.2 MHz",
+      "corner_mhz": 3.2,
+      "rise_ns": 244,
+      "fall_ns": 49,
+      "edge_values_are_tau": true
+    }
+  ],
+  "shadeDecoders": [
+    "comb-1h",
+    "notch"
+  ],
+  "shadePhases": [
+    0,
+    -25,
+    25
+  ],
+  "colors": {
+    "rows": [
+      {
+        "word": "56A9",
+        "modeledArcDegrees": 0.0,
+        "minChroma": 22.88,
+        "minPeptoDistance": 9.51,
+        "maxFieldDeltaE": 0.004,
+        "nominalComb": "#8D3062",
+        "nominalNotch": "#8D3062",
+        "slowTauNotch": "#4B2650",
+        "onCard": false,
+        "inRobustSet": false,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "54AB",
+        "modeledArcDegrees": 22.5,
+        "minChroma": 18.04,
+        "minPeptoDistance": 12.12,
+        "maxFieldDeltaE": 0.004,
+        "nominalComb": "#8C3939",
+        "nominalNotch": "#8C3939",
+        "slowTauNotch": "#4F2740",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      },
+      {
+        "word": "55AA",
+        "modeledArcDegrees": 45.0,
+        "minChroma": 18.06,
+        "minPeptoDistance": 9.61,
+        "maxFieldDeltaE": 0.007,
+        "nominalComb": "#824513",
+        "nominalNotch": "#824517",
+        "slowTauNotch": "#4F2A2E",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      },
+      {
+        "word": "D52A",
+        "modeledArcDegrees": 67.5,
+        "minChroma": 18.66,
+        "minPeptoDistance": 6.61,
+        "maxFieldDeltaE": 0.006,
+        "nominalComb": "#715304",
+        "nominalNotch": "#715305",
+        "slowTauNotch": "#4C301E",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "956A",
+        "modeledArcDegrees": 90.0,
+        "minChroma": 19.4,
+        "minPeptoDistance": 7.09,
+        "maxFieldDeltaE": 0.003,
+        "nominalComb": "#5B6104",
+        "nominalNotch": "#5B6102",
+        "slowTauNotch": "#453612",
+        "onCard": true,
+        "inRobustSet": false,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "B54A",
+        "modeledArcDegrees": 112.5,
+        "minChroma": 23.69,
+        "minPeptoDistance": 6.69,
+        "maxFieldDeltaE": 0.005,
+        "nominalComb": "#446D08",
+        "nominalNotch": "#436D03",
+        "slowTauNotch": "#3B3C0B",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "A55A",
+        "modeledArcDegrees": 135.0,
+        "minChroma": 27.68,
+        "minPeptoDistance": 6.02,
+        "maxFieldDeltaE": 0.004,
+        "nominalComb": "#307410",
+        "nominalNotch": "#2F7408",
+        "slowTauNotch": "#31410B",
+        "onCard": true,
+        "inRobustSet": false,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "AD52",
+        "modeledArcDegrees": 157.5,
+        "minChroma": 30.65,
+        "minPeptoDistance": 13.18,
+        "maxFieldDeltaE": 0.003,
+        "nominalComb": "#237620",
+        "nominalNotch": "#20761B",
+        "slowTauNotch": "#284510",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      },
+      {
+        "word": "A956",
+        "modeledArcDegrees": 180.0,
+        "minChroma": 22.41,
+        "minPeptoDistance": 13.56,
+        "maxFieldDeltaE": 0.007,
+        "nominalComb": "#1A7341",
+        "nominalNotch": "#1A7341",
+        "slowTauNotch": "#21461B",
+        "onCard": false,
+        "inRobustSet": false,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "AB54",
+        "modeledArcDegrees": 202.5,
+        "minChroma": 13.62,
+        "minPeptoDistance": 14.06,
+        "maxFieldDeltaE": 0.015,
+        "nominalComb": "#176A6B",
+        "nominalNotch": "#1A6A6B",
+        "slowTauNotch": "#1D452C",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      },
+      {
+        "word": "AA55",
+        "modeledArcDegrees": 225.0,
+        "minChroma": 13.81,
+        "minPeptoDistance": 13.2,
+        "maxFieldDeltaE": 0.01,
+        "nominalComb": "#215E90",
+        "nominalNotch": "#225E90",
+        "slowTauNotch": "#1D413E",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      },
+      {
+        "word": "2AD5",
+        "modeledArcDegrees": 247.5,
+        "minChroma": 14.89,
+        "minPeptoDistance": 11.03,
+        "maxFieldDeltaE": 0.005,
+        "nominalComb": "#3250AD",
+        "nominalNotch": "#3250AC",
+        "slowTauNotch": "#203C4F",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      },
+      {
+        "word": "6A95",
+        "modeledArcDegrees": 270.0,
+        "minChroma": 14.21,
+        "minPeptoDistance": 10.8,
+        "maxFieldDeltaE": 0.007,
+        "nominalComb": "#4842BB",
+        "nominalNotch": "#4842B9",
+        "slowTauNotch": "#27365C",
+        "onCard": true,
+        "inRobustSet": false,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "4AB5",
+        "modeledArcDegrees": 292.5,
+        "minChroma": 23.36,
+        "minPeptoDistance": 10.81,
+        "maxFieldDeltaE": 0.005,
+        "nominalComb": "#6036B9",
+        "nominalNotch": "#6036B7",
+        "slowTauNotch": "#303063",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      },
+      {
+        "word": "5AA5",
+        "modeledArcDegrees": 315.0,
+        "minChroma": 33.08,
+        "minPeptoDistance": 8.57,
+        "maxFieldDeltaE": 0.008,
+        "nominalComb": "#752FA8",
+        "nominalNotch": "#752FA7",
+        "slowTauNotch": "#3A2B64",
+        "onCard": false,
+        "inRobustSet": false,
+        "inDistinctFromPeptoSet": false
+      },
+      {
+        "word": "52AD",
+        "modeledArcDegrees": 337.5,
+        "minChroma": 30.54,
+        "minPeptoDistance": 8.86,
+        "maxFieldDeltaE": 0.008,
+        "nominalComb": "#852D89",
+        "nominalNotch": "#852D89",
+        "slowTauNotch": "#44275D",
+        "onCard": true,
+        "inRobustSet": true,
+        "inDistinctFromPeptoSet": true
+      }
+    ],
+    "profiles": [
+      [
+        "RC + 210/60 ns edges",
+        "comb-1h",
+        0
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "comb-1h",
+        -25
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "comb-1h",
+        25
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "notch",
+        0
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "notch",
+        -25
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "notch",
+        25
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "external-comb",
+        0
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "external-comb",
+        -25
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "external-comb",
+        25
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "external-two-sample",
+        0
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "external-two-sample",
+        -25
+      ],
+      [
+        "RC + 210/60 ns edges",
+        "external-two-sample",
+        25
+      ],
+      [
+        "RC only, 3.2 MHz",
+        "comb-1h",
+        0
+      ],
+      [
+        "RC only, 3.2 MHz",
+        "comb-1h",
+        -25
+      ],
+      [
+        "RC only, 3.2 MHz",
+        "comb-1h",
+        25
+      ],
+      [
+        "RC only, 3.2 MHz",
+        "notch",
+        0
+      ],
+      [
+        "RC only, 3.2 MHz",
+        "notch",
+        -25
+      ],
+      [
+        "RC only, 3.2 MHz",
+        "notch",
+        25
+      ],
+      [
+        "RC only, 6.0 MHz",
+        "comb-1h",
+        0
+      ],
+      [
+        "RC only, 6.0 MHz",
+        "comb-1h",
+        -25
+      ],
+      [
+        "RC only, 6.0 MHz",
+        "comb-1h",
+        25
+      ],
+      [
+        "RC only, 6.0 MHz",
+        "notch",
+        0
+      ],
+      [
+        "RC only, 6.0 MHz",
+        "notch",
+        -25
+      ],
+      [
+        "RC only, 6.0 MHz",
+        "notch",
+        25
+      ],
+      [
+        "RC + 180/75 ns edges",
+        "comb-1h",
+        0
+      ],
+      [
+        "RC + 180/75 ns edges",
+        "comb-1h",
+        -25
+      ],
+      [
+        "RC + 180/75 ns edges",
+        "comb-1h",
+        25
+      ],
+      [
+        "RC + 180/75 ns edges",
+        "notch",
+        0
+      ],
+      [
+        "RC + 180/75 ns edges",
+        "notch",
+        -25
+      ],
+      [
+        "RC + 180/75 ns edges",
+        "notch",
+        25
+      ],
+      [
+        "RC + 240/45 ns edges",
+        "comb-1h",
+        0
+      ],
+      [
+        "RC + 240/45 ns edges",
+        "comb-1h",
+        -25
+      ],
+      [
+        "RC + 240/45 ns edges",
+        "comb-1h",
+        25
+      ],
+      [
+        "RC + 240/45 ns edges",
+        "notch",
+        0
+      ],
+      [
+        "RC + 240/45 ns edges",
+        "notch",
+        -25
+      ],
+      [
+        "RC + 240/45 ns edges",
+        "notch",
+        25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "comb-1h",
+        0
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "comb-1h",
+        -25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "comb-1h",
+        25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "notch",
+        0
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "notch",
+        -25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "notch",
+        25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "external-comb",
+        0
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "external-comb",
+        -25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "external-comb",
+        25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "external-two-sample",
+        0
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "external-two-sample",
+        -25
+      ],
+      [
+        "Literal slow tau, 3.2 MHz",
+        "external-two-sample",
+        25
+      ]
+    ],
+    "independentDecoderRevision": "03ade4cfc4c0838810e7005ba40deeb2cbeae782",
+    "separableAtDeltaE": {
+      "6": 11,
+      "8": 10,
+      "10": 10,
+      "12": 7
+    },
+    "separableAndClearOfPeptoAtDeltaE10": 8,
+    "controls": {
+      "words": [
+        "AAAA",
+        "A5A5"
+      ],
+      "nominalComb": [
+        "#4D4D4D",
+        "#565656"
+      ],
+      "nominalNotch": [
+        "#4D4D4D",
+        "#56565B"
+      ],
+      "slowTauNotch": [
+        "#323232",
+        "#39393B"
+      ],
+      "maxLabChroma": [
+        0.4,
+        10.42
+      ]
+    },
+    "carrier": [
+      {
+        "path": "RC + 210/60 ns edges",
+        "carrierSurvivalPct": [
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          44.81,
+          42.1,
+          43.68
+        ],
+        "phaseShiftDeg": [
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -65.2,
+          -61.43,
+          -66.72
+        ],
+        "electricalY": [
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3198,
+          0.3021,
+          0.3375,
+          0.2639,
+          0.3198
+        ],
+        "nullCarrierPeak": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "RC only, 3.2 MHz",
+        "carrierSurvivalPct": [
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08,
+          67.08
+        ],
+        "phaseShiftDeg": [
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61,
+          -37.61
+        ],
+        "electricalY": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.4375,
+          0.5
+        ],
+        "nullCarrierPeak": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "RC only, 6.0 MHz",
+        "carrierSurvivalPct": [
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42,
+          86.42
+        ],
+        "phaseShiftDeg": [
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8,
+          -20.8
+        ],
+        "electricalY": [
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.5,
+          0.4375,
+          0.5
+        ],
+        "nullCarrierPeak": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "RC + 180/75 ns edges",
+        "carrierSurvivalPct": [
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          51.88,
+          49.63,
+          50.91
+        ],
+        "phaseShiftDeg": [
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -59.38,
+          -56.66,
+          -60.45
+        ],
+        "electricalY": [
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.367,
+          0.3531,
+          0.381,
+          0.3082,
+          0.367
+        ],
+        "nullCarrierPeak": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "RC + 240/45 ns edges",
+        "carrierSurvivalPct": [
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          36.0,
+          33.2,
+          34.89
+        ],
+        "phaseShiftDeg": [
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -72.06,
+          -67.33,
+          -74.05
+        ],
+        "electricalY": [
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.279,
+          0.2587,
+          0.2992,
+          0.2262,
+          0.279
+        ],
+        "nullCarrierPeak": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "Literal slow tau, 3.2 MHz",
+        "carrierSurvivalPct": [
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          19.41,
+          18.01,
+          18.65
+        ],
+        "phaseShiftDeg": [
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -91.23,
+          -85.35,
+          -93.12
+        ],
+        "electricalY": [
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.2115,
+          0.1971,
+          0.2258,
+          0.1699,
+          0.2115
+        ],
+        "nullCarrierPeak": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "carrierWordOrder": [
+      "56A9",
+      "54AB",
+      "55AA",
+      "D52A",
+      "956A",
+      "B54A",
+      "A55A",
+      "AD52",
+      "A956",
+      "AB54",
+      "AA55",
+      "2AD5",
+      "6A95",
+      "4AB5",
+      "5AA5",
+      "52AD",
+      "AAAA",
+      "A5A5",
+      "2A55",
+      "56AA"
+    ]
+  }
+}

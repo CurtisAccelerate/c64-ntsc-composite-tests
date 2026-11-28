@@ -1,0 +1,14 @@
+{
+  "chip": "6567R8",
+  "sha256": "4d153cdd767296a147f6206a731df7304dc98e29cd507dbc5b958ca3e8b46bd2",
+  "wrongDotsVsField0And1": [
+    [
+      0,
+      61840
+    ],
+    [
+      61840,
+      0
+    ]
+  ]
+}

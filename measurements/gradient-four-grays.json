@@ -1,0 +1,55 @@
+{
+  "method": "four-grays",
+  "profiles": 12,
+  "ramps": [
+    {
+      "hue": "Amber",
+      "largest8LineStepDeltaE": 3.56,
+      "maxFieldDeltaE": 0.303,
+      "maxHueDriftFromNominalDegrees": 91.6,
+      "minDeltaEFromYC": 3.12,
+      "nominalRawTextureLstarRMS": 7.27,
+      "nominalFirstAndLastLstar": [
+        25.8,
+        71.7
+      ]
+    },
+    {
+      "hue": "Lime",
+      "largest8LineStepDeltaE": 3.75,
+      "maxFieldDeltaE": 0.405,
+      "maxHueDriftFromNominalDegrees": 56.74,
+      "minDeltaEFromYC": 4.19,
+      "nominalRawTextureLstarRMS": 7.12,
+      "nominalFirstAndLastLstar": [
+        26.2,
+        71.9
+      ]
+    },
+    {
+      "hue": "Blue",
+      "largest8LineStepDeltaE": 3.45,
+      "maxFieldDeltaE": 0.298,
+      "maxHueDriftFromNominalDegrees": 100.79,
+      "minDeltaEFromYC": 3.34,
+      "nominalRawTextureLstarRMS": 7.52,
+      "nominalFirstAndLastLstar": [
+        28.1,
+        71.7
+      ]
+    },
+    {
+      "hue": "Violet",
+      "largest8LineStepDeltaE": 3.65,
+      "maxFieldDeltaE": 0.323,
+      "maxHueDriftFromNominalDegrees": 95.04,
+      "minDeltaEFromYC": 2.6,
+      "nominalRawTextureLstarRMS": 7.35,
+      "nominalFirstAndLastLstar": [
+        27.9,
+        72.0
+      ]
+    }
+  ],
+  "selected": "four-grays"
+}
